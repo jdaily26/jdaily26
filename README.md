@@ -1,5 +1,3 @@
-[![Josh Bocanegra — AI agents, work & purpose](./cover.jpg)](https://joshbocanegra.io/)
-
 I got into conversational AI in 2016 when my daughter inspired me to build SelenaBot. I co-founded Persona that same year. These days I build skills for AI agents out of work I do myself, from running events at Venus to making short films. [More about my work](https://joshbocanegra.io/background#career-selenabot)
 
 ## Agent skills I’m working on
